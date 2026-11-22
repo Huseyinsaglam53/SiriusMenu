@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ALANADIN.com/sitemap.xml
+Sitemap: https://siriusmenu.vercel.app/sitemap.xml

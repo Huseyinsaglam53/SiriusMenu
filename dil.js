@@ -44,7 +44,7 @@ var D={
 "Small Burger Menüleri":"Small Burger Menus","Pizza & İkili Menüler":"Pizza & Combo Menus","Kahve & Tatlı Menüleri":"Coffee & Dessert Menus",
 "Orta boy 25 cm · Büyük boy 32 cm":"Medium 25 cm · Large 32 cm","Tatlı deneyiminizi, dünya kahvelerinde %15 indirim ayrıcalığıyla taçlandırın.":"Crown your dessert experience with 15% off world coffees.",
 "Patates + içecek (Cola veya Ayran) · Gerçek Et, Gerçek Lezzet":"Fries + drink (Cola or Ayran) · Real Meat, Real Flavor","İkili menüler: 2 burger + patates + 1 içecek (Cola veya Ayran)":"Combo menus: 2 burgers + fries + 1 drink (Cola or Ayran)",
-"Orta":"Medium","Büyük":"Large",
+"Orta":"Medium","Büyük":"Large","Menüde ara":"Search the menu","Fiyat için sorunuz":"Ask for price","Kahve + Magnolya":"Coffee + Magnolia","Seçilebilir kahve + Magnolya":"Coffee of your choice + Magnolia",
 "Türk Kahvesi":"Turkish Coffee","Menengiç Kahvesi":"Menengiç Coffee (Terebinth)","Dibek Kahvesi":"Dibek Coffee","Salep":"Salep (Hot Orchid Drink)","Sıcak Çikolata":"Hot Chocolate","Limonata":"Lemonade",
 "Çay":"Tea","Duble Çay":"Double Tea","Yeşil Çay":"Green Tea","Ihlamur":"Linden Tea","Ada Çayı":"Sage Tea","Nane Limon":"Mint & Lemon","Hibiskus":"Hibiscus Tea",
 "Su":"Water","Ayran":"Ayran (Yogurt Drink)","Maden Suyu Çeşitleri":"Mineral Water (varieties)","Gazoz":"Gazoz (Soda)","Ice Tea Çeşitleri":"Iced Tea (varieties)","Meyve Suyu Çeşitleri":"Fruit Juice (varieties)","Kuzukulağı Mokteyl":"Sorrel Mocktail",
@@ -68,7 +68,7 @@ var I={
 "özel panelenmiş tavuk sarma":"specially breaded chicken wrap","gravyer":"gruyère","rokfor":"roquefort","roka/domates":"arugula/tomato","pizza sos":"pizza sauce",
 "sotelenmiş kültür ve istiridye mantarı":"sautéed button and oyster mushrooms","mantar":"mushroom","yeşil biber":"green pepper","mısır":"corn","zeytin":"olives","fesleğen yaprağı":"basil leaf",
 "200 gr fettuccine":"200 g fettuccine","200 gr ravioli":"200 g ravioli","sotelenmiş istiridye & kültür mantarı":"sautéed oyster & button mushrooms","tavuk sarma":"chicken","krema":"cream","sebze çeşnisi":"vegetable garnish","pesto sos":"pesto sauce",
-"anne burger":"Anne burger","cheese burger":"Cheese burger","angry burger":"Angry burger","usa burger":"USA burger"
+"kültür & istiridye mantarı":"button & oyster mushrooms","anne burger":"Anne burger","cheese burger":"Cheese burger","angry burger":"Angry burger","usa burger":"USA burger"
 };
 window.t=function(s){return L==='en'&&s&&D[s]?D[s]:s};
 window.td=function(s){
