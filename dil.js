@@ -4,6 +4,18 @@ var L='tr';
 try{L=localStorage.getItem('lang')||(/^tr/i.test(navigator.language||'tr')?'tr':'en')}catch(e){}
 window.LANG=L;
 var D={
+/* eklenen çeviriler */
+"MENÜ":"MENU","Çok Yakında":"Coming Soon","❄ Çok Yakında ❄":"❄ Coming Soon ❄","Kış Lezzetleri":"Winter Flavors",
+"Yeni sezon ürünlerimiz Sirius Cafe'ye geliyor.":"Our new seasonal products are coming to Sirius Cafe.",
+"Tarçınlı Kurabiye Adam":"Cinnamon Gingerbread Man","Ağaç Kurabiye":"Tree-Shaped Cookie",
+"4 Temmuz, Dikdemir Sk. No:5":"4 Temmuz, Dikdemir St. No:5","Sirius Cafe konum":"Sirius Cafe location",
+"Sayfa Bulunamadı | Sirius Cafe":"Page Not Found | Sirius Cafe","Aradığınız sayfa bulunamadı.":"The page you are looking for was not found.","Ana Sayfa":"Home",
+"Trüf Burger":"Truffle Burger","Kibrit Burger":"Matchstick Burger","Normal":"Regular","Trüf":"Truffle",
+"Normal, parmesanlı veya trüf yağlı":"Regular, with parmesan or truffle oil","Frambuazlı, limonlu":"Raspberry or lemon",
+"Sirius Cafe – özenle seçilmiş çekirdekler, usta baristalar ve sıcak bir atmosfer.":"Sirius Cafe – carefully selected beans, skilled baristas and a warm atmosphere.",
+"Sirius Cafe – özenle seçilmiş çekirdekler, usta baristalar ve sıcak bir atmosfer. Karamürsel, Kocaeli.":"Sirius Cafe – carefully selected beans, skilled baristas and a warm atmosphere. Karamürsel, Kocaeli.",
+"Sirius Cafe menüsü: kahveler, burger, pizza, makarna, tatlılar ve özel menüler.":"Sirius Cafe menu: coffees, burgers, pizzas, pasta, desserts and special menus.",
+"Sirius Cafe kendi üretimi doğal bal, zeytin, zeytinyağı, incir ve erik.":"Sirius Cafe's own natural honey, olives, olive oil, figs and plums.",
 /* ortak */
 "Menü":"Menu","Ürünlerimiz":"Our Products","Doğal Ürünlerimiz":"Our Natural Products","DOĞAL ÜRÜNLERİMİZ":"OUR NATURAL PRODUCTS","Doğal Ürünlerimiz | Sirius Cafe":"Our Natural Products | Sirius Cafe","Doğal Ürünlerimizi Gör":"See Our Natural Products","Niğde Gazozu":"Niğde Gazozu (Soda)","Meyveli Soda":"Fruit Soda","← Ana Sayfa":"← Home","Hakkımızda":"About","İletişim":"Contact",
 "Menü | Sirius Cafe":"Menu | Sirius Cafe","Kendi Üretimimiz | Sirius Cafe":"Our Own Products | Sirius Cafe","Sirius Cafe | Anın En Güzel Hali":"Sirius Cafe | The Best Version of the Moment",
@@ -64,7 +76,7 @@ var I={
 "kırmızı meyveler":"red berries","mango ve egzotik meyveler":"mango and exotic fruits",
 "240 gr burger köftesi":"240 g beef patty","120 gr burger köftesi":"120 g beef patty","sirius sos":"Sirius sauce","salatalık turşusu":"pickles","cheddar peyniri":"cheddar cheese",
 "çift köfte & 8 dilim cheddar ile":"with double patty & 8 slices of cheddar","kültür mantarı":"button mushroom","istiridye mantarı":"oyster mushroom","trüf yağı":"truffle oil","trüf yağlı":"truffle oil",
-"domates":"tomato","marul":"lettuce","kibrit patates":"shoestring fries","jalapeño turşusu":"pickled jalapeño","sriracha sos":"sriracha sauce","acı yağ":"chili oil",
+"domates":"tomato","marul":"lettuce","kibrit patates":"matchstick fries","sucuk":"sucuk (Turkish sausage)","jalapeño turşusu":"pickled jalapeño","sriracha sos":"sriracha sauce","acı yağ":"chili oil",
 "özel panelenmiş tavuk sarma":"specially breaded chicken wrap","gravyer":"gruyère","rokfor":"roquefort","roka/domates":"arugula/tomato","pizza sos":"pizza sauce",
 "sotelenmiş kültür ve istiridye mantarı":"sautéed button and oyster mushrooms","mantar":"mushroom","yeşil biber":"green pepper","mısır":"corn","zeytin":"olives","fesleğen yaprağı":"basil leaf",
 "200 gr fettuccine":"200 g fettuccine","200 gr ravioli":"200 g ravioli","sotelenmiş istiridye & kültür mantarı":"sautéed oyster & button mushrooms","tavuk sarma":"chicken","krema":"cream","sebze çeşnisi":"vegetable garnish","pesto sos":"pesto sauce",
@@ -89,11 +101,11 @@ function walk(){
   var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),x,list=[];
   while(x=w.nextNode()){var n=x.parentNode.nodeName;if(n!=='SCRIPT'&&n!=='STYLE')list.push(x)}
   list.forEach(function(x){var s=x.nodeValue.trim();if(s&&D[s])x.nodeValue=x.nodeValue.replace(s,D[s])});
-  document.querySelectorAll('[aria-label],[placeholder]').forEach(function(e){
-    ['aria-label','placeholder'].forEach(function(a){var v=e.getAttribute(a);if(v&&D[v])e.setAttribute(a,D[v])})})}
+  document.querySelectorAll('[aria-label],[placeholder],[alt],[title]').forEach(function(e){
+    ['aria-label','placeholder','alt','title'].forEach(function(a){var v=e.getAttribute(a);if(v&&D[v])e.setAttribute(a,D[v])})})}
 
 document.addEventListener('DOMContentLoaded',function(){
-  if(L==='en')walk();
+  if(L==='en'){walk();document.querySelectorAll('meta[name=description],meta[property="og:description"],meta[property="og:title"]').forEach(function(m){var v=m.getAttribute('content');if(v&&D[v])m.setAttribute('content',D[v])})}
   var b=document.createElement('button');b.type='button';b.className='lg';b.setAttribute('aria-label','Language / Dil');
   b.innerHTML='<span'+(L==='tr'?' class="on"':'')+'>TR</span><span'+(L==='en'?' class="on"':'')+'>EN</span>';
   b.onclick=function(){try{localStorage.setItem('lang',L==='en'?'tr':'en')}catch(e){}location.reload()};

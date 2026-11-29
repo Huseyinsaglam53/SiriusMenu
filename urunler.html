@@ -43,6 +43,7 @@ header .wrap{display:flex;justify-content:space-between;align-items:center}
 .eyebrow{display:flex;align-items:center;justify-content:center;gap:16px;color:var(--gold);letter-spacing:.5em;font-size:.72rem;text-transform:uppercase;max-width:420px;margin:0 auto 12px}
 .eyebrow:before,.eyebrow:after{content:"";flex:1;height:1px;background:var(--gold2);opacity:.6}
 h1{font-size:clamp(1.2rem,5.6vw,4.4rem);font-weight:300;letter-spacing:.12em;margin-right:-.12em;line-height:1.1;white-space:nowrap}
+html[lang=en] h1{font-size:clamp(1rem,4.5vw,3.8rem)}
 h1 .l{display:inline-block;animation:rise 1s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.2s + var(--i)*.05s)}
 h1 .sp{display:inline-block;width:.4em}
 @keyframes rise{from{opacity:0;transform:translateY(40px) scale(.92);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
