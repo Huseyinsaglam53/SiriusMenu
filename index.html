@@ -140,6 +140,12 @@ body{animation:pgin .7s ease}@keyframes pgin{from{opacity:0}to{opacity:1}}body.l
 .tz .tg span{border:1px solid var(--line);color:var(--gold);font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;padding:6px 14px;transition:.3s}
 .tz .tg span:hover{border-color:var(--gold);background:rgba(214,179,112,.08)}
 
+/* doğal ürünler vurgusu (menü her zaman daha baskın) */
+nav ul a.nv-m{color:var(--gold);font-weight:500}
+nav ul a.nv-d{color:var(--gold)}nav ul a.nv-d:before{content:"✦ ";font-size:.7em}
+.tz{border-color:var(--gold2);box-shadow:0 0 44px rgba(214,179,112,.10)}
+.tz h2{font-size:clamp(2rem,5.5vw,3rem)}
+
 /* ===== KIŞ TEMASI BAŞLANGIÇ (sezon bitince bu bloğu sil) ===== */
 :root{--bg:#07111d;--card:#0d1a2a;--line:#1f3650;--muted:#9db0c4;--ice:#bfe3ff}
 header,body.sc header{background:rgba(7,17,29,.92)}
@@ -173,7 +179,7 @@ section[style]{background:rgba(9,22,37,.75)!important}
 <header><div class="wrap"><nav>
 <a class="logo" href="#yakinda"><svg class="mark" viewBox="0 0 120 150" aria-hidden="true"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1d9a0"/><stop offset="1" stop-color="#b8924f"/></linearGradient></defs><path d="M18 102A42 42 0 1 1 102 102" fill="none" stroke="url(#g1)" stroke-width="1.6"/><path d="M60 38C61 70 66 83 98 87C66 91 61 104 60 142C59 104 54 91 22 87C54 83 59 70 60 38Z" fill="url(#g1)"/><path d="M60 3Q61 11 69 12Q61 13 60 22Q59 13 51 12Q59 11 60 3Z" fill="url(#g1)"/></svg><span>SIRIUS</span></a>
 <button class="burger" aria-label="Menü" aria-expanded="false" aria-controls="nl" onclick="var o=document.getElementById('nl').classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
-<ul id="nl" onclick="this.classList.remove('open');document.querySelector('.burger').setAttribute('aria-expanded',false)"><li><a href="#hakkimizda">Hakkımızda</a></li><li><a href="menu.html">Menü</a></li><li><a href="urunler.html">Ürünlerimiz</a></li><li><a href="#iletisim">İletişim</a></li></ul>
+<ul id="nl" onclick="this.classList.remove('open');document.querySelector('.burger').setAttribute('aria-expanded',false)"><li><a href="#hakkimizda">Hakkımızda</a></li><li><a class="nv-m" href="menu.html">Menü</a></li><li><a class="nv-d" href="urunler.html">Doğal Ürünlerimiz</a></li><li><a href="#iletisim">İletişim</a></li></ul>
 </nav></div></header>
 
 <!-- KIŞ ÇOK YAKINDA BAŞLANGIÇ -->
@@ -214,20 +220,20 @@ section[style]{background:rgba(9,22,37,.75)!important}
 <div class="more rv"><a class="btn fill" href="menu.html">Tüm Menüyü Gör</a></div>
 </div></section>
 
+<section class="teaser"><div class="wrap"><div class="tz rv">
+<span class="ey">Doğal Ürünlerimiz</span>
+<h2 class="gold">Doğadan Sofranıza</h2>
+<p>Kendi ürettiğimiz doğal bal, zeytinyağı, zeytin, incir ve erik, sınırlı miktarda ve özenle hazırlanıyor.</p>
+<div class="tg"><span>Doğal Bal</span><span>Zeytinyağı</span><span>Samanlı Zeytin</span><span>İncir</span><span>Erik</span></div>
+<a class="btn fill" href="urunler.html">Doğal Ürünlerimizi Gör</a>
+</div></div></section>
+
 <section style="background:rgba(13,13,13,.75)"><div class="wrap">
 <div class="title rv"><h2>Neden Sirius?</h2><span></span></div>
 <div class="grid">
 <div class="card rv"><h3>Taze Çekirdek</h3><p>Kahveler siparişinizle birlikte taze çekilir.</p></div>
 <div class="card rv"><h3>Usta Baristalar</h3><p>Her içecek dengeli ve tutarlı bir lezzet için özenle hazırlanır.</p></div>
 <div class="card rv"><h3>Sıcak Atmosfer</h3><p>Çalışmak, sohbet etmek ya da dinlenmek için rahat bir mekan.</p></div>
-</div></div></section>
-
-<section class="teaser"><div class="wrap"><div class="tz rv">
-<span class="ey">Kendi Üretimimiz</span>
-<h2 class="gold">Doğadan Sofranıza</h2>
-<p>Kendi ürettiğimiz doğal bal, zeytinyağı, zeytin, incir ve erik, sınırlı miktarda ve özenle hazırlanıyor.</p>
-<div class="tg"><span>Doğal Bal</span><span>Zeytinyağı</span><span>Samanlı Zeytin</span><span>İncir</span><span>Erik</span></div>
-<a class="btn fill" href="urunler.html">Ürünlerimizi Gör</a>
 </div></div></section>
 
 <section id="iletisim"><div class="wrap">

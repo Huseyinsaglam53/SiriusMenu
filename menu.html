@@ -47,7 +47,7 @@ h1{font-size:clamp(2.6rem,9vw,4.2rem);font-weight:300;letter-spacing:.3em;margin
 .item{position:relative;display:flex;align-items:baseline;gap:12px;padding:10px 8px;margin:0 -8px;opacity:0;transition:background .3s,transform .3s}
 .cat.in .item{animation:fi .55s ease both;animation-delay:calc(var(--k)*.045s + .15s)}
 .item:hover{background:rgba(214,179,112,.07);transform:translateX(6px)}
-.item .n{font-size:1.02rem;letter-spacing:.04em;transition:color .3s}
+.item .n{font-size:1.02rem;letter-spacing:.04em;font-style:italic;transition:color .3s}
 .item:hover .n{color:var(--gold)}
 .item .d{color:var(--muted);font-size:.82rem;display:block;line-height:1.45;margin-top:2px}
 .item .dots{flex:1;border-bottom:1px dotted #3a3220;transform:translateY(-4px);transition:border-color .3s}
@@ -107,7 +107,7 @@ header,.tabs{background:rgba(7,17,29,.93)}
 <body>
 <div id="pg"></div><div id="glow"></div>
 <canvas id="stars"></canvas>
-<header><div class="wrap"><a class="logo" href="index.html"><svg class="mark" viewBox="0 0 120 150" aria-hidden="true"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1d9a0"/><stop offset="1" stop-color="#b8924f"/></linearGradient></defs><path d="M18 102A42 42 0 1 1 102 102" fill="none" stroke="url(#g1)" stroke-width="1.6"/><path d="M60 38C61 70 66 83 98 87C66 91 61 104 60 142C59 104 54 91 22 87C54 83 59 70 60 38Z" fill="url(#g1)"/><path d="M60 3Q61 11 69 12Q61 13 60 22Q59 13 51 12Q59 11 60 3Z" fill="url(#g1)"/></svg><span>SIRIUS</span></a><div class="hn"><a class="back" href="urunler.html">Ürünlerimiz</a><a class="back" href="index.html">← Ana Sayfa</a></div></div></header>
+<header><div class="wrap"><a class="logo" href="index.html"><svg class="mark" viewBox="0 0 120 150" aria-hidden="true"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1d9a0"/><stop offset="1" stop-color="#b8924f"/></linearGradient></defs><path d="M18 102A42 42 0 1 1 102 102" fill="none" stroke="url(#g1)" stroke-width="1.6"/><path d="M60 38C61 70 66 83 98 87C66 91 61 104 60 142C59 104 54 91 22 87C54 83 59 70 60 38Z" fill="url(#g1)"/><path d="M60 3Q61 11 69 12Q61 13 60 22Q59 13 51 12Q59 11 60 3Z" fill="url(#g1)"/></svg><span>SIRIUS</span></a><div class="hn"><a class="back" href="urunler.html">Doğal Ürünlerimiz</a><a class="back" href="index.html">← Ana Sayfa</a></div></div></header>
 <div class="wrap">
 <div class="top"><svg class="mark" viewBox="0 0 120 150" aria-hidden="true"><defs><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f1d9a0"/><stop offset="1" stop-color="#b8924f"/></linearGradient></defs><path d="M18 102A42 42 0 1 1 102 102" fill="none" stroke="url(#g2)" stroke-width="1.6"/><path d="M60 38C61 70 66 83 98 87C66 91 61 104 60 142C59 104 54 91 22 87C54 83 59 70 60 38Z" fill="url(#g2)"/><path d="M60 3Q61 11 69 12Q61 13 60 22Q59 13 51 12Q59 11 60 3Z" fill="url(#g2)"/></svg><h1 class="gold">MENÜ</h1><p class="sub">Anın En Güzel Hali.</p></div>
 <input class="search" id="q" type="search" placeholder="Menüde ara…" aria-label="Menüde ara">
@@ -120,61 +120,63 @@ header,.tabs{background:rgba(7,17,29,.93)}
 const ZAM_ORANI = 0;      // % zam (0 = zamsız, menüdeki fiyatlar)
 const YUVARLA   = 0.01;
 const zamli = f => Number((Math.round(f*(1+ZAM_ORANI/100)/YUVARLA)*YUVARLA).toFixed(2));
-const fmt = n => (Number.isInteger(n)?String(n):n.toLocaleString('tr-TR',{minimumFractionDigits:2,maximumFractionDigits:2})) + ' ₺';
-const pr = u => u.secenek ? u.secenek.map(s=>`<small>${t(s[0])}</small>${fmt(zamli(s[1]))}`).join('<br>') : (typeof u.fiyat==='string' ? u.fiyat+' ₺' : fmt(zamli(u.fiyat)));
+const fmt = n => (Number.isInteger(n)?String(n):n.toLocaleString('tr-TR',{minimumFractionDigits:2,maximumFractionDigits:2}));
+const pr = u => u.secenek ? u.secenek.map(s=>`<small>${t(s[0])}</small>${fmt(zamli(s[1]))}`).join('<br>') : (typeof u.fiyat==='string' ? u.fiyat : fmt(zamli(u.fiyat)));
 /* ===== MENÜ — fiyatlar menüdeki gibi (zamsız) =====
    fiyat: sayı ya da "90-110" gibi yazı olabilir. aciklama ve not isteğe bağlı. */
 const MENU = [
   { kategori: "Türk Kahveleri", urunler: [
-    { ad: "Türk Kahvesi", fiyat: 90 },
-    { ad: "Menengiç Kahvesi", fiyat: 95 },
-    { ad: "Dibek Kahvesi", fiyat: 95 },
+    { ad: "Türk Kahvesi", fiyat: 100 },
+    { ad: "Menengiç Kahvesi", fiyat: 110 },
+    { ad: "Dibek Kahvesi", fiyat: 110 },
   ]},
   { kategori: "Sıcak Kahve & İçecekler", urunler: [
-    { ad: "Espresso", fiyat: 100 },
-    { ad: "Americano", fiyat: 120 },
-    { ad: "Cappuccino", fiyat: 150 },
-    { ad: "Cappuccino Brûlée", fiyat: 175 },
-    { ad: "Latte", fiyat: 150 },
-    { ad: "Latte Macchiato", fiyat: 160 },
-    { ad: "Mocha", fiyat: 170 },
-    { ad: "White Chocolate Mocha", fiyat: 170 },
+    { ad: "Espresso", fiyat: 120 },
+    { ad: "Americano", fiyat: 150 },
+    { ad: "Cappuccino", fiyat: 180 },
+    { ad: "Cappuccino Brûlée", fiyat: 200 },
+    { ad: "Latte", fiyat: 180 },
+    { ad: "Latte Macchiato", fiyat: 180 },
+    { ad: "Mocha", fiyat: 200 },
+    { ad: "White Chocolate Mocha", fiyat: 200 },
     { ad: "Espresso Macchiato", fiyat: 150 },
-    { ad: "Flat White", fiyat: 160 },
-    { ad: "Caramel Latte", fiyat: 170 },
+    { ad: "Flat White", fiyat: 180 },
+    { ad: "Caramel Latte", fiyat: 200 },
     { ad: "Cortado", fiyat: 170 },
-    { ad: "Salep", fiyat: 160 },
-    { ad: "Sıcak Çikolata", fiyat: 160 },
+    { ad: "Salep", fiyat: 170 },
+    { ad: "Sıcak Çikolata", fiyat: 190 },
   ]},
   { kategori: "Soğuk Kahve & İçecekler", urunler: [
-    { ad: "Milkshake", aciklama: "Vanilya, çikolata, çilek, mango, bisküvi", fiyat: 170 },
-    { ad: "Frozen", aciklama: "Yaban mersini, orman meyvesi, çilek, mango, kavun, ananas, coconut", fiyat: 170 },
+    { ad: "Milkshake", aciklama: "Vanilya, çikolata, çilek, mango, bisküvi", fiyat: 180 },
+    { ad: "Frozen", aciklama: "Yaban mersini, orman meyvesi, çilek, mango, kavun, ananas, coconut", fiyat: 180 },
+    { ad: "Cold Brew", fiyat: 150 },
     { ad: "Ice Americano", fiyat: 150 },
-    { ad: "Ice Latte", fiyat: 160 },
-    { ad: "Ice Mocha", fiyat: 170 },
-    { ad: "Ice White Mocha", fiyat: 170 },
-    { ad: "Frappe", fiyat: 170 },
-    { ad: "Limonata", fiyat: 160 },
+    { ad: "Ice Latte", fiyat: 180 },
+    { ad: "Ice Mocha", fiyat: 200 },
+    { ad: "Ice White Mocha", fiyat: 200 },
+    { ad: "Frappe", fiyat: 180 },
+    { ad: "Limonata", fiyat: 170 },
   ]},
   { kategori: "Çay Çeşitleri", urunler: [
     { ad: "Çay", fiyat: 30 },
     { ad: "Duble Çay", fiyat: 50 },
-    { ad: "Yeşil Çay", fiyat: 110 },
-    { ad: "Ihlamur", fiyat: 110 },
-    { ad: "Ada Çayı", fiyat: 110 },
-    { ad: "Nane Limon", fiyat: 110 },
-    { ad: "Hibiskus", fiyat: 110 },
+    { ad: "Yeşil Çay", fiyat: 130 },
+    { ad: "Ihlamur", fiyat: 130 },
+    { ad: "Ada Çayı", fiyat: 130 },
+    { ad: "Nane Limon", fiyat: 130 },
+    { ad: "Hibiskus", fiyat: 130 },
   ]},
   { kategori: "Meşrubatlar", urunler: [
-    { ad: "Su", fiyat: 25 },
+    { ad: "Su", fiyat: 30 },
     { ad: "Ayran", fiyat: 40 },
-    { ad: "Maden Suyu Çeşitleri", fiyat: 40 },
-    { ad: "Gazoz", fiyat: 65 },
+    { ad: "Maden Suyu Çeşitleri", fiyat: 50 },
+    { ad: "Niğde Gazozu", fiyat: 70 },
+    { ad: "Meyveli Soda", fiyat: 60 },
     { ad: "Cola", fiyat: 90 },
     { ad: "Fanta", fiyat: 90 },
-    { ad: "Ice Tea Çeşitleri", fiyat: 85 },
+    { ad: "Ice Tea Çeşitleri", fiyat: 90 },
     { ad: "Meyve Suyu Çeşitleri", fiyat: 85 },
-    { ad: "Churchill", fiyat: 70 },
+    { ad: "Churchill", fiyat: 80 },
     { ad: "Red Bull", fiyat: 120 },
   ]},
   { kategori: "Mokteyller", urunler: [
@@ -194,13 +196,13 @@ const MENU = [
     { ad: "Anne Burger", aciklama: "120 gr burger köftesi, sirius sos, salatalık turşusu, domates, marul", fiyat: 280 },
     { ad: "Tavuk Burger", aciklama: "Özel panelenmiş tavuk sarma, sirius sos, salatalık turşusu, domates, marul", fiyat: 275 },
   ]},
-  { kategori: "Pizza Çeşitleri", not: "Orta boy 25 cm · Büyük boy 32 cm", urunler: [
-    { ad: "Dört Peynirli Pizza", aciklama: "Mozzarella, gravyer, rokfor, parmesan, roka/domates", secenek: [["Orta",335],["Büyük",365]] },
-    { ad: "Mantarlı Pizza", aciklama: "Pizza sos, mozzarella, sotelenmiş kültür ve istiridye mantarı", secenek: [["Orta",275],["Büyük",310]] },
-    { ad: "Karışık Pizza", aciklama: "Pizza sos, mozzarella, sucuk, mantar, yeşil biber, mısır, zeytin", secenek: [["Orta",275],["Büyük",310]] },
-    { ad: "Pepperoni Pizza", aciklama: "Pizza sos, mozzarella, pepperoni", secenek: [["Orta",275],["Büyük",310]] },
-    { ad: "Mexican Pizza", aciklama: "Pizza sos, mozzarella, sucuk, yeşil biber, jalapeño turşusu, cheddar", secenek: [["Orta",275],["Büyük",310]] },
-    { ad: "Margarita Pizza", aciklama: "Pizza sos, mozzarella, fesleğen yaprağı", secenek: [["Orta",265],["Büyük",300]] },
+  { kategori: "Pizza Çeşitleri", urunler: [
+    { ad: "Dört Peynirli Pizza", aciklama: "Mozzarella, gravyer, rokfor, parmesan, roka/domates", fiyat: 365 },
+    { ad: "Mantarlı Pizza", aciklama: "Pizza sos, mozzarella, sotelenmiş kültür ve istiridye mantarı", fiyat: 310 },
+    { ad: "Karışık Pizza", aciklama: "Pizza sos, mozzarella, sucuk, mantar, yeşil biber, mısır, zeytin", fiyat: 310 },
+    { ad: "Pepperoni Pizza", aciklama: "Pizza sos, mozzarella, pepperoni", fiyat: 310 },
+    { ad: "Mexican Pizza", aciklama: "Pizza sos, mozzarella, sucuk, yeşil biber, jalapeño turşusu, cheddar", fiyat: 310 },
+    { ad: "Margarita Pizza", aciklama: "Pizza sos, mozzarella, fesleğen yaprağı", fiyat: 300 },
   ]},
   { kategori: "Aperatifler", urunler: [
     { ad: "Kaşarlı Gözleme", fiyat: 150 },
@@ -209,9 +211,9 @@ const MENU = [
     { ad: "Peynirli Gözleme", fiyat: 150 },
     { ad: "Kaşarlı Tost", fiyat: 140 },
     { ad: "Karışık Tost", fiyat: 160 },
-    { ad: "Çift Kaşarlı Tost", fiyat: 160 },
+    { ad: "Çift Kaşarlı Tost", fiyat: 140 },
     { ad: "Sucuklu Tost", fiyat: 140 },
-    { ad: "Porsiyon Patates Çeşitleri", aciklama: "Parmesan, trüf yağlı", fiyat: "90-110" },
+    { ad: "Porsiyon Patates Çeşitleri", aciklama: "Normal, parmesanlı veya trüf yağlı", secenek: [["Normal",100],["Parmesan",150],["Trüf",150]] },
     { ad: "Soğan Halkası", fiyat: 100 },
     { ad: "Patates Kroket", fiyat: 110 },
     { ad: "Cheese Sticks", fiyat: 150 },
@@ -227,12 +229,12 @@ const MENU = [
     { ad: "San Sebastian", fiyat: 260 },
     { ad: "Lotus Cup", fiyat: 240 },
     { ad: "Spoonful", fiyat: 220 },
-    { ad: "Cheesecake", fiyat: 220 },
+    { ad: "Cheesecake", aciklama: "Frambuazlı, limonlu", fiyat: 240 },
     { ad: "Tiramisu", fiyat: 220 },
     { ad: "Dökme Profiterol", fiyat: 220 },
-    { ad: "Magnolya", fiyat: 190 },
-    { ad: "Fırında Sütlaç", fiyat: 110 },
-    { ad: "Supangle", fiyat: 120 },
+    { ad: "Magnolya", fiyat: 180 },
+    { ad: "Fırında Sütlaç", fiyat: 130 },
+    { ad: "Supangle", fiyat: 130 },
     { ad: "Bardak Waffle", fiyat: 250 },
     { ad: "Tabak Waffle", fiyat: 400 },
   ]},

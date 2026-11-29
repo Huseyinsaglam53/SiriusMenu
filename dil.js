@@ -5,7 +5,7 @@ try{L=localStorage.getItem('lang')||(/^tr/i.test(navigator.language||'tr')?'tr':
 window.LANG=L;
 var D={
 /* ortak */
-"Menü":"Menu","Ürünlerimiz":"Our Products","← Ana Sayfa":"← Home","Hakkımızda":"About","İletişim":"Contact",
+"Menü":"Menu","Ürünlerimiz":"Our Products","Doğal Ürünlerimiz":"Our Natural Products","DOĞAL ÜRÜNLERİMİZ":"OUR NATURAL PRODUCTS","Doğal Ürünlerimiz | Sirius Cafe":"Our Natural Products | Sirius Cafe","Doğal Ürünlerimizi Gör":"See Our Natural Products","Niğde Gazozu":"Niğde Gazozu (Soda)","Meyveli Soda":"Fruit Soda","← Ana Sayfa":"← Home","Hakkımızda":"About","İletişim":"Contact",
 "Menü | Sirius Cafe":"Menu | Sirius Cafe","Kendi Üretimimiz | Sirius Cafe":"Our Own Products | Sirius Cafe","Sirius Cafe | Anın En Güzel Hali":"Sirius Cafe | The Best Version of the Moment",
 "Anın En Güzel Hali.":"The Best Version of the Moment.","ANIN EN GÜZEL HALİ":"THE BEST VERSION OF THE MOMENT","Yukarı":"Back to top",
 /* ana sayfa */
