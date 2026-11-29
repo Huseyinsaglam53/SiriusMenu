@@ -7,7 +7,7 @@ var D={
 /* eklenen çeviriler */
 "MENÜ":"MENU","Çok Yakında":"Coming Soon","❄ Çok Yakında ❄":"❄ Coming Soon ❄","Kış Lezzetleri":"Winter Flavors",
 "Yeni sezon ürünlerimiz Sirius Cafe'ye geliyor.":"Our new seasonal products are coming to Sirius Cafe.",
-"Tarçınlı Kurabiye Adam":"Cinnamon Gingerbread Man","Ağaç Kurabiye":"Tree-Shaped Cookie",
+"Tarçınlı Kurabiye Adam":"Cinnamon Gingerbread Man","Portakallı Sirius Özel Kurabiye":"Orange Sirius Special Cookie","Ağaç Kurabiye":"Tree-Shaped Cookie",
 "4 Temmuz, Dikdemir Sk. No:5":"4 Temmuz, Dikdemir St. No:5","Sirius Cafe konum":"Sirius Cafe location",
 "Sayfa Bulunamadı | Sirius Cafe":"Page Not Found | Sirius Cafe","Aradığınız sayfa bulunamadı.":"The page you are looking for was not found.","Ana Sayfa":"Home",
 "Trüf Burger":"Truffle Burger","Kibrit Burger":"Matchstick Burger","Normal":"Regular","Trüf":"Truffle",
@@ -17,7 +17,7 @@ var D={
 "Sirius Cafe menüsü: kahveler, burger, pizza, makarna, tatlılar ve özel menüler.":"Sirius Cafe menu: coffees, burgers, pizzas, pasta, desserts and special menus.",
 "Sirius Cafe kendi üretimi doğal bal, zeytin, zeytinyağı, incir ve erik.":"Sirius Cafe's own natural honey, olives, olive oil, figs and plums.",
 /* ortak */
-"Menü":"Menu","Ürünlerimiz":"Our Products","Doğal Ürünlerimiz":"Our Natural Products","DOĞAL ÜRÜNLERİMİZ":"OUR NATURAL PRODUCTS","Doğal Ürünlerimiz | Sirius Cafe":"Our Natural Products | Sirius Cafe","Doğal Ürünlerimizi Gör":"See Our Natural Products","Niğde Gazozu":"Niğde Gazozu (Soda)","Meyveli Soda":"Fruit Soda","← Ana Sayfa":"← Home","Hakkımızda":"About","İletişim":"Contact",
+"Menü":"Menu","Ürünlerimiz":"Our Products","Doğal Ürünlerimiz":"Our Natural Products","DOĞAL ÜRÜNLERİMİZ":"OUR NATURAL PRODUCTS","Doğal Ürünlerimiz | Sirius Cafe":"Our Natural Products | Sirius Cafe","Doğal Ürünlerimizi Gör":"See Our Natural Products","Niğde Gazozu":"Niğde Gazozu (Turkish Soda)","Meyveli Soda":"Fruit Soda","← Ana Sayfa":"← Home","Hakkımızda":"About","İletişim":"Contact",
 "Menü | Sirius Cafe":"Menu | Sirius Cafe","Kendi Üretimimiz | Sirius Cafe":"Our Own Products | Sirius Cafe","Sirius Cafe | Anın En Güzel Hali":"Sirius Cafe | The Best Version of the Moment",
 "Anın En Güzel Hali.":"The Best Version of the Moment.","ANIN EN GÜZEL HALİ":"THE BEST VERSION OF THE MOMENT","Yukarı":"Back to top",
 /* ana sayfa */
@@ -28,13 +28,13 @@ var D={
 "Neden Sirius?":"Why Sirius?","Taze Çekirdek":"Fresh Beans","Kahveler siparişinizle birlikte taze çekilir.":"Coffee is ground fresh with your order.",
 "Usta Baristalar":"Skilled Baristas","Her içecek dengeli ve tutarlı bir lezzet için özenle hazırlanır.":"Every drink is prepared with care for a balanced, consistent taste.",
 "Sıcak Atmosfer":"Warm Atmosphere","Çalışmak, sohbet etmek ya da dinlenmek için rahat bir mekan.":"A comfortable place to work, chat or relax.",
-"Kendi Üretimimiz":"Our Own Production","Doğadan Sofranıza":"From Nature to Your Table",
-"Kendi ürettiğimiz doğal bal, zeytinyağı, zeytin, incir ve erik, sınırlı miktarda ve özenle hazırlanıyor.":"Our own natural honey, olive oil, olives, figs and plums are prepared with care in limited quantities.",
+"Kendi Üretimimiz":"Our Own Produce","Doğadan Sofranıza":"From Nature to Your Table",
+"Kendi ürettiğimiz doğal bal, zeytinyağı, zeytin, incir ve erik, sınırlı miktarda ve özenle hazırlanıyor.":"Our own natural honey, olive oil, olives, figs and plums are produced with care in limited quantities.",
 "Doğal Bal":"Natural Honey","Zeytinyağı":"Olive Oil","Samanlı Zeytin":"Straw-Cured Olives","İncir":"Figs","Erik":"Plums","Ürünlerimizi Gör":"See Our Products",
 "Adres":"Address","Telefon":"Phone","E-posta":"Email","Çalışma Saatleri":"Opening Hours","Her gün 08:00 – 24:00":"Every day 08:00 – 24:00",
 "WhatsApp ile yaz →":"Message on WhatsApp →","Konum":"Location","Haritayı Göster":"Show Map","Yol Tarifi":"Directions","Sirius Cafe. Tüm hakları saklıdır.":"Sirius Cafe. All rights reserved.",
 /* ürünler sayfası */
-"KENDİ ÜRETİMİMİZ":"OUR OWN PRODUCTION","Doğal, katkısız, emekle yetişen lezzetler.":"Natural, additive-free flavors grown with care.",
+"KENDİ ÜRETİMİMİZ":"OUR OWN PRODUCE","Doğal, katkısız, emekle yetişen lezzetler.":"Natural, additive-free flavors grown with care.",
 "DOĞAL BAL":"NATURAL HONEY","ZEYTİNYAĞI":"OLIVE OIL","SAMANLI ZEYTİN":"STRAW-CURED OLIVES","İNCİR":"FIGS","ERİK":"PLUMS",
 "Fiyatlar kilogram veya litre başınadır. Stok durumu için bize ulaşın.":"Prices are per kilogram or liter. Contact us for stock availability.",
 "Üreticiden doğrudan sofranıza":"Straight from the producer to your table","Doğal":"Natural","Özenle seçilmiş, doğal ürünler":"Carefully selected natural products",
@@ -54,21 +54,21 @@ var D={
 "Türk Kahveleri":"Turkish Coffees","Sıcak Kahve & İçecekler":"Hot Coffee & Drinks","Soğuk Kahve & İçecekler":"Cold Coffee & Drinks","Çay Çeşitleri":"Teas","Meşrubatlar":"Soft Drinks","Mokteyller":"Mocktails",
 "Hamburger Çeşitleri":"Burgers","Pizza Çeşitleri":"Pizzas","Aperatifler":"Appetizers & Snacks","Makarnalar & Çorba":"Pasta & Soup","Tatlı Çeşitleri":"Desserts",
 "Small Burger Menüleri":"Small Burger Menus","Pizza & İkili Menüler":"Pizza & Combo Menus","Kahve & Tatlı Menüleri":"Coffee & Dessert Menus",
-"Orta boy 25 cm · Büyük boy 32 cm":"Medium 25 cm · Large 32 cm","Tatlı deneyiminizi, dünya kahvelerinde %15 indirim ayrıcalığıyla taçlandırın.":"Crown your dessert experience with 15% off world coffees.",
+"Orta boy 25 cm · Büyük boy 32 cm":"Medium 25 cm · Large 32 cm","Tatlı deneyiminizi, dünya kahvelerinde %15 indirim ayrıcalığıyla taçlandırın.":"Complete your dessert experience with 15% off our world coffees.",
 "Patates + içecek (Cola veya Ayran) · Gerçek Et, Gerçek Lezzet":"Fries + drink (Cola or Ayran) · Real Meat, Real Flavor","İkili menüler: 2 burger + patates + 1 içecek (Cola veya Ayran)":"Combo menus: 2 burgers + fries + 1 drink (Cola or Ayran)",
 "Orta":"Medium","Büyük":"Large","Menüde ara":"Search the menu","Fiyat için sorunuz":"Ask for price","Kahve + Magnolya":"Coffee + Magnolia","Seçilebilir kahve + Magnolya":"Coffee of your choice + Magnolia",
-"Türk Kahvesi":"Turkish Coffee","Menengiç Kahvesi":"Menengiç Coffee (Terebinth)","Dibek Kahvesi":"Dibek Coffee","Salep":"Salep (Hot Orchid Drink)","Sıcak Çikolata":"Hot Chocolate","Limonata":"Lemonade",
-"Çay":"Tea","Duble Çay":"Double Tea","Yeşil Çay":"Green Tea","Ihlamur":"Linden Tea","Ada Çayı":"Sage Tea","Nane Limon":"Mint & Lemon","Hibiskus":"Hibiscus Tea",
-"Su":"Water","Ayran":"Ayran (Yogurt Drink)","Maden Suyu Çeşitleri":"Mineral Water (varieties)","Gazoz":"Gazoz (Soda)","Ice Tea Çeşitleri":"Iced Tea (varieties)","Meyve Suyu Çeşitleri":"Fruit Juice (varieties)","Kuzukulağı Mokteyl":"Sorrel Mocktail",
+"Türk Kahvesi":"Turkish Coffee","Menengiç Kahvesi":"Menengiç Coffee (Terebinth)","Dibek Kahvesi":"Dibek Coffee","Salep":"Salep (Hot Orchid-Root Drink)","Sıcak Çikolata":"Hot Chocolate","Limonata":"Lemonade",
+"Çay":"Turkish Tea","Duble Çay":"Double Turkish Tea","Yeşil Çay":"Green Tea","Ihlamur":"Linden Tea","Ada Çayı":"Sage Tea","Nane Limon":"Mint & Lemon Tea","Hibiskus":"Hibiscus Tea",
+"Su":"Water","Ayran":"Ayran (Yogurt Drink)","Maden Suyu Çeşitleri":"Mineral Water (assorted)","Gazoz":"Gazoz (Soda)","Ice Tea Çeşitleri":"Iced Tea (assorted flavors)","Meyve Suyu Çeşitleri":"Fruit Juice (assorted)","Kuzukulağı Mokteyl":"Sorrel Mocktail",
 "Tavuk Burger":"Chicken Burger","Kaşarlı Gözleme":"Gözleme with Kaşar Cheese","Sucuk Kaşarlı Gözleme":"Gözleme with Sucuk & Cheese","Patatesli Gözleme":"Gözleme with Potato","Peynirli Gözleme":"Gözleme with Cheese",
-"Kaşarlı Tost":"Cheese Toastie","Karışık Tost":"Mixed Toastie","Çift Kaşarlı Tost":"Double Cheese Toastie","Sucuklu Tost":"Sucuk Toastie",
+"Kaşarlı Tost":"Grilled Cheese Sandwich","Karışık Tost":"Mixed Grilled Sandwich","Çift Kaşarlı Tost":"Double Cheese Grilled Sandwich","Sucuklu Tost":"Sucuk Grilled Sandwich",
 "Porsiyon Patates Çeşitleri":"Fries Portions","Soğan Halkası":"Onion Rings","Patates Kroket":"Potato Croquettes","Günün Çorbası":"Soup of the Day",
 "Pesto Soslu Fettuccine":"Fettuccine with Pesto","Mantarlı Kremalı Fettuccine":"Creamy Mushroom Fettuccine","Peynirli Ravioli":"Cheese Ravioli",
 "Dört Peynirli Pizza":"Four Cheese Pizza","Mantarlı Pizza":"Mushroom Pizza","Karışık Pizza":"Mixed Pizza","Margarita Pizza":"Margherita Pizza","Pizza Menüsü":"Pizza Menu",
 "Dökme Profiterol":"Profiteroles","Magnolya":"Magnolia","Fırında Sütlaç":"Baked Rice Pudding","Supangle":"Supangle (Chocolate Pudding)","Bardak Waffle":"Waffle Cup","Tabak Waffle":"Waffle Plate",
 "Tavuk + Small Cheese":"Chicken + Small Cheese","Trüf + Tavuk":"Truffle + Chicken","Kahve + San Sebastian":"Coffee + San Sebastian","Kahve + Magnolia":"Coffee + Magnolia","Kahve + Supangle":"Coffee + Supangle",
 "Seçilebilir kahve + San Sebastian":"Coffee of your choice + San Sebastian","Seçilebilir kahve + Magnolia":"Coffee of your choice + Magnolia","Kahve + Supangle ":"Coffee + Supangle",
-"3 pizza + 1 L Cola · 4 peynirli hariç":"3 pizzas + 1 L Cola · except Four Cheese","Trüf burger + Tavuk burger":"Truffle burger + Chicken burger","Tavuk burger + Cheese burger":"Chicken burger + Cheese burger","Anne burger + Cheese burger":"Anne burger + Cheese burger","Cheese burger + Anne burger":"Cheese burger + Anne burger"
+"3 pizza + 1 L Cola · 4 peynirli hariç":"3 pizzas + 1 L Cola · excluding Four Cheese","Trüf burger + Tavuk burger":"Truffle burger + Chicken burger","Tavuk burger + Cheese burger":"Chicken burger + Cheese burger","Anne burger + Cheese burger":"Anne burger + Cheese burger","Cheese burger + Anne burger":"Cheese burger + Anne burger"
 };
 var I={
 "vanilya":"vanilla","çikolata":"chocolate","çilek":"strawberry","bisküvi":"biscuit","yaban mersini":"blueberry","orman meyvesi":"forest fruits","kavun":"melon","ananas":"pineapple",
