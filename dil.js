@@ -5,6 +5,8 @@ try{L=localStorage.getItem('lang')||(/^tr/i.test(navigator.language||'tr')?'tr':
 window.LANG=L;
 var D={
 /* eklenen çeviriler */
+"❄ Yılbaşına Özel ❄":"❄ New Year Special ❄","Yılbaşına Özel Yeni Ürünler":"New Year Special New Products","Yeni sezon ürünlerimiz Sirius Cafe'de sizi bekliyor.":"Our new seasonal products are waiting for you at Sirius Cafe.",
+"3'lü Kurabiye Kampanyası":"3-Cookie Deal","Dilediğiniz 3 kurabiye":"Any 3 cookies of your choice",
 "MENÜ":"MENU","Çok Yakında":"Coming Soon","❄ Çok Yakında ❄":"❄ Coming Soon ❄","Kış Lezzetleri":"Winter Flavors",
 "Yeni sezon ürünlerimiz Sirius Cafe'ye geliyor.":"Our new seasonal products are coming to Sirius Cafe.",
 "Tarçınlı Kurabiye Adam":"Cinnamon Gingerbread Man","Portakallı Sirius Özel Kurabiye":"Orange Sirius Special Cookie","Ağaç Kurabiye":"Tree-Shaped Cookie",

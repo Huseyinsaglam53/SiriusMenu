@@ -143,6 +143,7 @@ const MENU = [
     { ad: "Flat White", fiyat: 180 },
     { ad: "Caramel Latte", fiyat: 200 },
     { ad: "Cortado", fiyat: 170 },
+    { ad: "Pumpkin Spice Latte", fiyat: 220 },
     { ad: "Salep", fiyat: 170 },
     { ad: "Sıcak Çikolata", fiyat: 190 },
   ]},
@@ -154,6 +155,7 @@ const MENU = [
     { ad: "Ice Latte", fiyat: 180 },
     { ad: "Ice Mocha", fiyat: 200 },
     { ad: "Ice White Mocha", fiyat: 200 },
+    { ad: "Pumpkin Spice Latte", fiyat: 220 },
     { ad: "Frappe", fiyat: 180 },
     { ad: "Limonata", fiyat: 170 },
   ]},
@@ -237,6 +239,10 @@ const MENU = [
     { ad: "Supangle", fiyat: 130 },
     { ad: "Bardak Waffle", fiyat: 250 },
     { ad: "Tabak Waffle", fiyat: 400 },
+    { ad: "Tarçınlı Kurabiye Adam", fiyat: 50 },
+    { ad: "Portakallı Sirius Özel Kurabiye", fiyat: 50 },
+    { ad: "Ağaç Kurabiye", fiyat: 50 },
+    { ad: "3'lü Kurabiye Kampanyası", aciklama: "Dilediğiniz 3 kurabiye", fiyat: 120 },
   ]},
   { kategori: "Small Burger Menüleri", ozel: true, not: "Patates + içecek (Cola veya Ayran) · Gerçek Et, Gerçek Lezzet", urunler: [
     { ad: "Small Anne", aciklama: "Anne burger, sirius sos, salatalık turşusu, domates, marul", secenek: [["Cola",245],["Ayran",230]] },
@@ -269,7 +275,7 @@ const ALG={"Menengiç Kahvesi":"sk","Dibek Kahvesi":"s","Cappuccino":"s","Cappuc
 "San Sebastian":"gsy","Lotus Cup":"gso","Spoonful":"gsy","Cheesecake":"gsy","Tiramisu":"gsy","Dökme Profiterol":"gsy","Magnolya":"gs","Fırında Sütlaç":"s","Supangle":"sy","Bardak Waffle":"gsyo","Tabak Waffle":"gsyo",
 "Small Anne":"gyhus","Small Cheese":"gyhus","Small Angry":"gyhus","Small USA":"gyhus",
 "Pizza Menüsü":"gs","Tavuk + Small Cheese":"gsyhu","Cheese + Small Anne":"gsyhu","Trüf + Tavuk":"gsyhu",
-"Kahve + San Sebastian":"gsy","Kahve + Magnolya":"gs","Kahve + Supangle":"sy"};
+"Kahve + San Sebastian":"gsy","Kahve + Magnolya":"gs","Kahve + Supangle":"sy","Pumpkin Spice Latte":"s","Tarçınlı Kurabiye Adam":"gsy","Portakallı Sirius Özel Kurabiye":"gsy","Ağaç Kurabiye":"gsy","3'lü Kurabiye Kampanyası":"gsy"};
 const alg=n=>{const a=ALG[n];if(!a)return '';return `<span class="al"><em>${t('Alerjen:')}</em>`+(a==='?'?`<b>${t('Günlük değişir, sorunuz')}</b>`:[...a].map(c=>`<b>${t(AL[c])}</b>`).join(''))+`</span>`};
 var up=document.getElementById('up');
 addEventListener('scroll',function(){if(up)up.classList.toggle('show',scrollY>500)});
