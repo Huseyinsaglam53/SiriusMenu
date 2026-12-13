@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Menü | Sirius Cafe</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="icon" type="image/svg+xml" href="favicon.svg"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="theme-color" content="#07111d"><link rel="canonical" href="https://siriusmenu.vercel.app/menu.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Sirius Cafe"><meta property="og:locale" content="tr_TR"><meta property="og:title" content="Menü | Sirius Cafe"><meta property="og:description" content="Sirius Cafe menüsü: kahveler, burger, pizza, makarna, tatlılar ve özel menüler."><meta property="og:url" content="https://siriusmenu.vercel.app/menu.html"><meta property="og:image" content="https://siriusmenu.vercel.app/og-image.png"><meta name="twitter:card" content="summary_large_image"><meta name="description" content="Sirius Cafe menüsü: kahveler, burger, pizza, makarna, tatlılar ve özel menüler.">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500;1,600&family=Jost:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500;1,600&family=Jost:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Mountains+of+Christmas:wght@700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#0a0a0a;--card:#111;--gold:#d6b370;--gold2:#a8854a;--text:#efe7d6;--muted:#968e7b;--line:#2a2418}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -100,6 +100,23 @@ header,.tabs{background:rgba(7,17,29,.93)}
 .cat.promo{background:linear-gradient(160deg,#143049,#0d1a2a 55%)}
 .item .dots{border-bottom-color:#2c4a6b}
 /* ===== KIŞ TEMASI BİTİŞ ===== */
+
+/* ===== YILBAŞI ÖZEL BÖLÜM ===== */
+.cat.ny{grid-column:1/-1;border:1px solid #c8283c;border-top:3px solid #fff;background:linear-gradient(160deg,#1d3556,#0d1a2a 60%);box-shadow:0 0 40px rgba(200,40,60,.25),0 0 0 1px rgba(191,227,255,.15)}
+.cat.ny h2{font-family:'Mountains of Christmas',cursive;font-weight:700;font-size:2.6rem;letter-spacing:.03em;color:#fff;text-shadow:0 0 18px rgba(160,210,255,.6)}
+.cat.ny h2 i{color:#ff6b7a;font-size:1.4rem}
+.cat.ny:after{content:"YILBAŞI";background:#c8283c;color:#fff}
+html[lang=en] .cat.ny:after{content:"NEW YEAR"}
+.cat.ny .item .n{font-family:'Mountains of Christmas',cursive;font-weight:700;font-style:normal;font-size:1.5rem;letter-spacing:.02em;color:#fff}
+.cat.ny .item:hover .n{color:#ffd37a}
+.cat.ny .item:before{background:#c8283c}
+.cat.ny .note{font-family:'Mountains of Christmas',cursive;font-weight:700;font-style:normal;font-size:1.45rem;color:#ffd37a;border-color:#c8283c;background:rgba(200,40,60,.12)}
+.item.kamp{background:rgba(200,40,60,.15);border:1px dashed #ff8a96;padding:14px 12px;margin:8px -12px}
+.item .p .old{font-size:1rem;color:var(--muted);text-decoration:line-through;margin-right:10px}
+.tabs button.nyt{border-color:#c8283c;color:#ff8a96;font-family:'Mountains of Christmas',cursive;font-weight:700;font-size:1.05rem;letter-spacing:.05em;text-transform:none}
+.tabs button.nyt.on{background:#c8283c;border-color:#c8283c;color:#fff;box-shadow:0 0 18px rgba(200,40,60,.5)}
+@media(max-width:560px){.cat.ny h2{font-size:2.1rem}.cat.ny .item .n{font-size:1.3rem}}
+/* ===== YILBAŞI ÖZEL BİTİŞ ===== */
 </style>
 <script src="dil.js?v=4"></script>
 <script>window.t=window.t||function(s){return s};window.td=window.td||window.t;window.LANG=window.LANG||'tr'</script>
@@ -125,6 +142,13 @@ const pr = u => u.secenek ? u.secenek.map(s=>`<small>${t(s[0])}</small>${fmt(zam
 /* ===== MENÜ — fiyatlar menüdeki gibi (zamsız) =====
    fiyat: sayı ya da "90-110" gibi yazı olabilir. aciklama ve not isteğe bağlı. */
 const MENU = [
+  { kategori: "Yılbaşına Özel", ozel: true, ny: true, urunler: [
+    { ad: "Pumpkin Spice Latte", aciklama: "Sıcak veya soğuk servis", fiyat: 220 },
+    { ad: "Tarçınlı Kurabiye Adam", fiyat: 50 },
+    { ad: "Portakallı Sirius Özel Kurabiye", fiyat: 50 },
+    { ad: "Ağaç Kurabiye", fiyat: 50 },
+    { ad: "3'lü Kurabiye Kampanyası", aciklama: "Dilediğiniz 3 kurabiye", fiyat: '<s class="old">150</s>120', kamp: true },
+  ]},
   { kategori: "Türk Kahveleri", urunler: [
     { ad: "Türk Kahvesi", fiyat: 100 },
     { ad: "Menengiç Kahvesi", fiyat: 110 },
@@ -227,7 +251,7 @@ const MENU = [
     { ad: "Peynirli Ravioli", aciklama: "200 gr ravioli, krema, parmesan", fiyat: 310 },
     { ad: "Günün Çorbası", fiyat: 80 },
   ]},
-  { kategori: "Tatlı Çeşitleri", not: "Tatlı deneyiminizi, dünya kahvelerinde %15 indirim ayrıcalığıyla taçlandırın.", urunler: [
+  { kategori: "Tatlı Çeşitleri", urunler: [
     { ad: "San Sebastian", fiyat: 260 },
     { ad: "Lotus Cup", fiyat: 240 },
     { ad: "Spoonful", fiyat: 220 },
@@ -242,7 +266,7 @@ const MENU = [
     { ad: "Tarçınlı Kurabiye Adam", fiyat: 50 },
     { ad: "Portakallı Sirius Özel Kurabiye", fiyat: 50 },
     { ad: "Ağaç Kurabiye", fiyat: 50 },
-    { ad: "3'lü Kurabiye Kampanyası", aciklama: "Dilediğiniz 3 kurabiye", fiyat: 120 },
+    { ad: "3'lü Kurabiye Kampanyası", aciklama: "Dilediğiniz 3 kurabiye", fiyat: '<s class="old">150</s>120', kamp: true },
   ]},
   { kategori: "Small Burger Menüleri", ozel: true, not: "Patates + içecek (Cola veya Ayran) · Gerçek Et, Gerçek Lezzet", urunler: [
     { ad: "Small Anne", aciklama: "Anne burger, sirius sos, salatalık turşusu, domates, marul", secenek: [["Cola",245],["Ayran",230]] },
@@ -303,13 +327,13 @@ function render(filter){
   const html=MENU.filter(k=>!cur||k.kategori===cur).map(k=>{
     const us=k.urunler.filter(u=>lc(u.ad+' '+t(u.ad)+' '+(u.aciklama||'')+' '+td(u.aciklama||'')).includes(qs));
     if(!us.length)return '';
-    return `<section class="cat rv${k.ozel?' promo':''}"><h2><i>✦</i>${t(k.kategori)}</h2>`+us.map((u,j)=>`<div class="item" style="--k:${j}"><div><span class="n">${t(u.ad)}</span>${u.aciklama?`<span class="d">${td(u.aciklama)}</span>`:''}${alg(u.ad)}</div><span class="dots"></span><span class="p${u.secenek?' multi':''}">${pr(u)}</span></div>`).join('')+(k.not?`<p class="note">${t(k.not)}</p>`:'')+`</section>`;
+    return `<section class="cat rv${k.ozel?' promo':''}${k.ny?' ny':''}"><h2><i>${k.ny?'❄':'✦'}</i>${t(k.kategori)}</h2>`+us.map((u,j)=>`<div class="item${u.kamp?' kamp':''}" style="--k:${j}"><div><span class="n">${t(u.ad)}</span>${u.aciklama?`<span class="d">${td(u.aciklama)}</span>`:''}${alg(u.ad)}</div><span class="dots"></span><span class="p${u.secenek?' multi':''}">${pr(u)}</span></div>`).join('')+(k.not?`<p class="note">${t(k.not)}</p>`:'')+`</section>`;
   }).join('');
   menuEl.innerHTML=html?`<div class="cats">${html}</div>`:`<p class="empty">${t('Aradığınız ürün bulunamadı.')}</p>`;
   [...tabsEl.children].forEach(b=>{const on=(b.dataset.k||null)===cur;b.classList.toggle('on',on);if(on&&b.scrollIntoView)b.scrollIntoView({inline:'center',block:'nearest'})});
   obs();
 }
-tabsEl.innerHTML=`<button data-k="">${t('Tümü')}</button>`+MENU.map(k=>`<button data-k="${k.kategori}">${t(k.kategori)}</button>`).join('');
+tabsEl.innerHTML=`<button data-k="">${t('Tümü')}</button>`+MENU.map(k=>`<button data-k="${k.kategori}"${k.ny?' class="nyt"':''}>${t(k.kategori)}</button>`).join('');
 tabsEl.onclick=e=>{if(e.target.tagName==='BUTTON'){render(e.target.dataset.k||null);scrollTo({top:document.getElementById('q').offsetTop-70,behavior:'smooth'})}};
 document.getElementById('q').oninput=e=>{qs=lc(e.target.value.trim());render()};
 (function(){var q=document.getElementById('q');q.placeholder=t('Menüde ara…');q.setAttribute('aria-label',t('Menüde ara'))})();
