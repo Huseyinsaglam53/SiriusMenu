@@ -5,6 +5,19 @@ try{L=localStorage.getItem('lang')||(/^tr/i.test(navigator.language||'tr')?'tr':
 window.LANG=L;
 var D={
 /* eklenen çeviriler */
+/* yılbaşı çarkı */
+"ve üzeri hesapta geçerli.":"or more on the bill.","İndirim üst sınırı:":"Maximum discount:","Diğer kampanyalarla birleştirilemez.":"Cannot be combined with other offers.","Kuponun geçerli olduğu en düşük hesap tutarı kuponda yazar.":"The minimum bill amount for your coupon is shown on the coupon.",
+"Çark hazırlanıyor…":"Preparing the wheel…","Çevirme hakkını kullandın. 3 gün sonra tekrar dene.":"You have used your spin. Try again in 3 days.",
+"Kod kontrol ediliyor…":"Checking code…","Çok fazla deneme. Biraz sonra tekrar dene.":"Too many attempts. Please try again shortly.","Sistem şu an hazır değil. Kasadan yardım iste.":"The system is not ready right now. Please ask at the register.","Bağlantı hatası. Tekrar dene.":"Connection error. Please try again.",
+"Bu kod daha önce kullanıldı. Yeni kod için kasaya başvur.":"This code has already been used. Please ask at the register for a new one.","Bu tarayıcıda kod doğrulanamıyor. Güncel bir tarayıcı kullan.":"This browser cannot verify the code. Please use an up-to-date browser.",
+"Hediye kazandın:":"You won a gift:","🍪 Kurabiye":"🍪 Cookie","🎁 Sürpriz":"🎁 Surprise","🍵 Çay":"🍵 Tea","Kurabiye":"Cookie","🍋 Limonata":"🍋 Lemonade","🍮 Sütlaç":"🍮 Rice Pudding","🧅 Soğan Halkası":"🧅 Onion Rings","🥪 Tost":"🥪 Toast","🍨 Magnolya":"🍨 Magnolia","🥔 Kroket":"🥔 Croquettes","☕ Kahve":"☕ Coffee","🍵 Duble Çay":"🍵 Double Tea","Çarkı çevir, yılbaşı indirimini ya da sürpriz hediyeni kap. Her çevirişte bir ödül kazanırsın.":"Spin the wheel and grab a New Year discount or a surprise gift. Every spin wins a prize.",
+
+"Yılbaşı Çarkı":"New Year Wheel","Çarkı çevir, yılbaşı indirimini kap. Her çevirişte bir indirim kazanırsın.":"Spin the wheel and grab your New Year discount. Every spin wins a discount.",
+"Etkinlik katılım ücreti":"Event entry fee","Çarkı çevir.":"Spin the wheel.","Aynı telefondan 3 günde bir çevirebilirsin.":"You can spin once every 3 days from the same phone.","Kazandığın indirim ya da hediye kodunu kasada göster.":"Show your discount or gift code at the register.",
+"Çarkı çevir":"Spin the wheel","Tekrar çevir":"Spin again","Kasadan aldığın çark kodunu gir":"Enter the wheel code you got at the register","Onayla":"Confirm",
+"Kazandın:":"You won:","indirim":"discount","Bu kodu kasada göster.":"Show this code at the register.","Son kullanma:":"Valid until:",
+"Çark kodunu gir.":"Enter the wheel code.","Kod geçersiz. Kodu kasadan alabilirsin.":"Invalid code. You can get one at the register.",
+
 "Yılbaşına Özel":"New Year Special","Sıcak veya soğuk servis":"Served hot or iced",
 "❄ Yılbaşına Özel ❄":"❄ New Year Special ❄","Yılbaşına Özel Yeni Ürünler":"New Year Special New Products","Yeni sezon ürünlerimiz Sirius Cafe'de sizi bekliyor.":"Our new seasonal products are waiting for you at Sirius Cafe.",
 "3'lü Kurabiye Kampanyası":"3-Cookie Deal","Dilediğiniz 3 kurabiye":"Any 3 cookies of your choice",
