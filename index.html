@@ -267,7 +267,7 @@ section[style]{background:rgba(9,22,37,.75)!important}
 /* ===== YILBAŞI ÇARKI BİTİŞ ===== */
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Sirius Cafe","url":"https://siriusmenu.vercel.app/","image":"https://siriusmenu.vercel.app/og-image.png","telephone":"+905551081684","email":"huseyinsglm4@gmail.com","priceRange":"₺₺","servesCuisine":["Kahve","Burger","Pizza","Tatlı"],"sameAs":["https://www.instagram.com/siriuscoffee41/"],"hasMenu":"https://siriusmenu.vercel.app/menu.html","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"08:00","closes":"24:00"}],"address":{"@type":"PostalAddress","streetAddress":"4 Temmuz, Dikdemir Sk. No:5","postalCode":"41500","addressLocality":"Karamürsel","addressRegion":"Kocaeli","addressCountry":"TR"}}</script>
-<script src="dil.js?v=12"></script>
+<script src="dil.js?v=13"></script>
 <script>window.t=window.t||function(s){return s};window.td=window.td||window.t;window.LANG=window.LANG||'tr'</script>
 </head>
 <body>
@@ -446,7 +446,8 @@ var CARK={
     {ad:"🎁 Sürpriz", renk:"#d6b370", yazi:"#1a1206"},
     {ad:"🎁 Sürpriz", renk:"#c8283c"},
     {ad:"🎁 Sürpriz", renk:"#1d3556"},
-    {ad:"🎁 Sürpriz", renk:"#d6b370", yazi:"#1a1206"}
+    {ad:"🎁 Sürpriz", renk:"#d6b370", yazi:"#1a1206"},
+    {ad:"🎁 Sürpriz", renk:"#1d3556"}
   ]
 };
 /* ============================================== */
@@ -522,7 +523,7 @@ go.onclick=function(){
     busy=false;go.disabled=false;
     if(x.s===409)say(T('Çevirme hakkını kullandın. 3 gün sonra tekrar dene.'));
     else if(x.s===429)say(T('Çok fazla deneme. Biraz sonra tekrar dene.'));
-    else say(T('Sistem şu an hazır değil. Kasadan yardım iste.'));
+    else say(T('Sistem şu an hazır değil. Kasadan yardım iste.')+' ('+x.s+')');
   }).catch(function(){busy=false;go.disabled=false;say(T('Bağlantı hatası. Tekrar dene.'))});
 };
 try{

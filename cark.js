@@ -13,7 +13,7 @@ const IP_GUNLUK_LIMIT = 40;     /* aynı IP'den günde en fazla bu kadar çevirm
    tekSefer:true -> bu ödül toplamda yalnızca 1 kez verilir. */
 const DILIMLER = [
   /* min: kuponun geçerli olduğu en düşük hesap (₺).  max: en fazla indirim tutarı (₺). */
-  { ad: '🍵 Çay', tur: 'hediye', simge: '🍵', metin: 'Çay', min: 200, olasilik: 49.1 },
+  { ad: '🍵 Çay', tur: 'hediye', simge: '🍵', metin: 'Çay', min: 200, olasilik: 44.1 },
   { ad: '🍶 Salep', tur: 'hediye', simge: '🍶', metin: 'Salep', min: 700, olasilik: 0.1 },
   { ad: '%3',  tur: 'indirim', oran: 3,  min: 300, max: 10,  olasilik: 16 },
   { ad: '🍋 Limonata', tur: 'hediye', simge: '🍋', metin: 'Limonata', min: 700, olasilik: 0.1 },
@@ -31,6 +31,7 @@ const DILIMLER = [
   { ad: '🍰 San Sebastian', tur: 'hediye', simge: '🍰', metin: 'San Sebastian', min: 1000, olasilik: 0.1 },
   { ad: '%10', tur: 'indirim', oran: 10, min: 1000, max: 100, olasilik: 0.4 },
   { ad: '🥔 Kroket', tur: 'hediye', simge: '🥔', metin: 'Patates Kroket', min: 450, olasilik: 0.1 },
+  { ad: '🎁 Sürpriz', tur: 'hediye', simge: '🐰', metin: 'Tavşan Kulaklık', min: 400, olasilik: 5 },
 ];
 
 const URL_ = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL;
