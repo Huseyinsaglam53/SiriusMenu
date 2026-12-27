@@ -221,6 +221,14 @@ section[style]{background:rgba(9,22,37,.75)!important}
 @media(prefers-reduced-motion:reduce){.xm-fly{display:none}}
 /* ===== KIZAK BİTİŞ ===== */
 
+/* ===== GERİ SAYIM ===== */
+.gs{text-align:center;margin-bottom:40px}
+.gs p{color:var(--ice);font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;margin-bottom:12px}
+.gs-row{display:flex;justify-content:center;gap:10px}
+.gs-row div{width:78px;padding:10px 0;border:1px solid var(--line);border-top:3px solid #eaf6ff;border-radius:12px;background:var(--card)}
+.gs-row b{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-size:2.2rem;font-weight:500;line-height:1.1;color:#ffd37a;font-variant-numeric:tabular-nums}
+.gs-row span{display:block;color:var(--muted);font-size:.62rem;letter-spacing:.15em;text-transform:uppercase}
+.gs h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:2.4rem;color:#ffd37a}
 /* ===== YILBAŞI ÇARKI ===== */
 #cark{position:relative;z-index:1;padding:104px 0 56px;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 50% 0,rgba(200,40,60,.22),transparent 65%),radial-gradient(ellipse at 50% 100%,rgba(150,205,255,.12),transparent 60%)}
 .cw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:46px;align-items:center}
@@ -256,21 +264,10 @@ section[style]{background:rgba(9,22,37,.75)!important}
 .cw-res p{color:var(--muted);font-size:.88rem;margin:0}
 @media(max-width:820px){.cw{grid-template-columns:1fr;gap:34px}.cw-stage{order:-1;width:min(86%,380px)}#cark{padding-top:96px}}
 @media(prefers-reduced-motion:reduce){#carkCv{transition-duration:.6s!important}}
-
-/* ===== YILBAŞI GERİ SAYIM ===== */
-.cw-countdown{margin:4px 0 22px;padding:16px 18px;border:1px solid rgba(191,227,255,.35);background:linear-gradient(135deg,rgba(29,53,86,.72),rgba(7,17,29,.82));max-width:430px;box-shadow:0 8px 28px rgba(0,0,0,.22)}
-.cw-countdown-label{display:block;color:#bfe3ff;font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;margin-bottom:10px}
-.cw-countdown-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;text-align:center}
-.cw-countdown-unit{padding:8px 4px;border:1px solid rgba(191,227,255,.16);background:rgba(255,255,255,.035)}
-.cw-countdown-num{display:block;color:#fff;font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(1.8rem,5vw,2.45rem);line-height:1.05;font-variant-numeric:tabular-nums}
-.cw-countdown-unit small{display:block;color:#9db0c4;font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;margin-top:5px}
-.cw-countdown-done{color:#ffd37a;text-align:center;font-family:'Cormorant Garamond',serif;font-size:1.5rem}
-@media(max-width:420px){.cw-countdown{padding:13px 10px}.cw-countdown-grid{gap:5px}.cw-countdown-unit small{font-size:.52rem;letter-spacing:.08em}}
-/* ===== YILBAŞI GERİ SAYIM BİTİŞ ===== */
 /* ===== YILBAŞI ÇARKI BİTİŞ ===== */
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CafeOrCoffeeShop","name":"Sirius Cafe","url":"https://siriusmenu.vercel.app/","image":"https://siriusmenu.vercel.app/og-image.png","telephone":"+905551081684","email":"huseyinsglm4@gmail.com","priceRange":"₺₺","servesCuisine":["Kahve","Burger","Pizza","Tatlı"],"sameAs":["https://www.instagram.com/siriuscoffee41/"],"hasMenu":"https://siriusmenu.vercel.app/menu.html","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"08:00","closes":"24:00"}],"address":{"@type":"PostalAddress","streetAddress":"4 Temmuz, Dikdemir Sk. No:5","postalCode":"41500","addressLocality":"Karamürsel","addressRegion":"Kocaeli","addressCountry":"TR"}}</script>
-<script src="dil.js?v=8"></script>
+<script src="dil.js?v=12"></script>
 <script>window.t=window.t||function(s){return s};window.td=window.td||window.t;window.LANG=window.LANG||'tr'</script>
 </head>
 <body>
@@ -296,7 +293,11 @@ setTimeout(end,3700);e.addEventListener('click',end);addEventListener('keydown',
 </nav></div></header>
 
 <!-- YILBAŞI ÇARKI BAŞLANGIÇ -->
-<section id="cark"><div class="wrap"><div class="cw">
+<section id="cark"><div class="wrap">
+<div class="gs" id="gs"><p>Yeni yıla kalan süre</p><div class="gs-row">
+<div><b id="gsG">0</b><span>Gün</span></div><div><b id="gsS">00</b><span>Saat</span></div><div><b id="gsD">00</b><span>Dakika</span></div><div><b id="gsN">00</b><span>Saniye</span></div>
+</div></div>
+<div class="cw">
 <div class="cw-info">
 <h2>Yılbaşı Çarkı</h2>
 <p>Çarkı çevir, yılbaşı indirimini ya da sürpriz hediyeni kap. Her çevirişte bir ödül kazanırsın.</p>
@@ -304,18 +305,9 @@ setTimeout(end,3700);e.addEventListener('click',end);addEventListener('keydown',
 <li>Çarkı çevir.</li>
 <li>Kazandığın indirim ya da hediye kodunu kasada göster.</li>
 <li>Aynı telefondan 3 günde bir çevirebilirsin.</li>
-<li>Kuponun geçerli olduğu en düşük hesap tutarı kuponda yazar.</li>
+<li>Çarkı çevirme şartı: minimum 200 ₺ hesap.</li>
 </ol>
-<div class="cw-countdown" id="cwCountdown" role="timer" aria-live="off">
-<div class="cw-countdown-label">Çark açılana kalan süre</div>
-<div class="cw-countdown-grid">
-<div class="cw-countdown-unit"><span class="cw-countdown-num" id="cwDays">00</span><small>Gün</small></div>
-<div class="cw-countdown-unit"><span class="cw-countdown-num" id="cwHours">00</span><small>Saat</small></div>
-<div class="cw-countdown-unit"><span class="cw-countdown-num" id="cwMinutes">00</span><small>Dakika</small></div>
-<div class="cw-countdown-unit"><span class="cw-countdown-num" id="cwSeconds">00</span><small>Saniye</small></div>
-</div>
-</div>
-<button class="cw-btn" id="cwGo" type="button" disabled>31 Aralık’ta açılıyor</button>
+<button class="cw-btn" id="cwGo" type="button">Çarkı çevir</button>
 <div class="cw-msg" id="cwMsg" role="status" aria-live="polite"></div>
 <div class="cw-res" id="cwRes" aria-live="polite"><h3 id="cwResT"></h3><div class="kod" id="cwKod"></div><p id="cwResP"></p></div>
 </div>
@@ -432,49 +424,29 @@ if(matchMedia('(hover:hover)').matches&&!matchMedia('(prefers-reduced-motion:red
 }
 </script>
 <script>
-/* Çark, 31 Aralık 2026 Perşembe 00:00 (Türkiye saati) itibarıyla açılır. */
-(function(){
-  var hedef=new Date('2026-12-31T00:00:00+03:00').getTime();
-  var dugme=document.getElementById('cwGo');
-  var kutu=document.getElementById('cwCountdown');
-  if(!kutu)return;
-  var alanlar={gun:document.getElementById('cwDays'),saat:document.getElementById('cwHours'),dakika:document.getElementById('cwMinutes'),saniye:document.getElementById('cwSeconds')};
-  function iki(n){return String(n).padStart(2,'0')}
-  function guncelle(){
-    var kalan=Math.max(0,hedef-Date.now());
-    if(kalan<=0){kutu.innerHTML='<div class="cw-countdown-done">🎉 Çark açıldı! Bol şans! 🎉</div>';if(dugme){dugme.disabled=false;dugme.textContent='Çarkı çevir'}clearInterval(saatleyici);return}
-    var gun=Math.floor(kalan/86400000);kalan%=86400000;
-    var saat=Math.floor(kalan/3600000);kalan%=3600000;
-    var dakika=Math.floor(kalan/60000);var saniye=Math.floor((kalan%60000)/1000);
-    alanlar.gun.textContent=iki(gun);alanlar.saat.textContent=iki(saat);alanlar.dakika.textContent=iki(dakika);alanlar.saniye.textContent=iki(saniye);
-  }
-  guncelle();var saatleyici=setInterval(guncelle,1000);
-})();
-</script>
-<script>
 /* ===== ÇARK AYARLARI ===== */
 var CARK={
   /* Dilimler yalnızca ÇİZİM içindir. Oranlar, hediyeler ve limitler sunucuda: api/cark.js
      SIRA api/cark.js içindeki DILIMLER ile aynı kalmalı. */
   dilimler:[
-    {ad:"🍵 Çay", renk:"#c8283c"},
-    {ad:"🍶 Salep", renk:"#1d3556"},
-    {ad:"%3", renk:"#d6b370", yazi:"#1a1206"},
-    {ad:"🍋 Limonata", renk:"#c8283c"},
-    {ad:"☕ Kahve", renk:"#1d3556"},
-    {ad:"☕ Latte", renk:"#d6b370", yazi:"#1a1206"},
-    {ad:"%5", renk:"#c8283c"},
-    {ad:"🍮 Sütlaç", renk:"#1d3556"},
-    {ad:"🍵 Duble Çay", renk:"#d6b370", yazi:"#1a1206"},
-    {ad:"🧅 Soğan Halkası", renk:"#c8283c"},
+    {ad:"🎁 Sürpriz", renk:"#c8283c"},
     {ad:"🎁 Sürpriz", renk:"#1d3556"},
-    {ad:"🥪 Tost", renk:"#d6b370", yazi:"#1a1206"},
-    {ad:"🍪 Kurabiye", renk:"#c8283c"},
-    {ad:"🍨 Magnolya", renk:"#1d3556"},
-    {ad:"%7", renk:"#d6b370", yazi:"#1a1206"},
-    {ad:"🍰 San Sebastian", renk:"#c8283c"},
-    {ad:"%10", renk:"#1d3556"},
-    {ad:"🥔 Kroket", renk:"#d6b370", yazi:"#1a1206"}
+    {ad:"🎁 Sürpriz", renk:"#d6b370", yazi:"#1a1206"},
+    {ad:"🎁 Sürpriz", renk:"#c8283c"},
+    {ad:"🎁 Sürpriz", renk:"#1d3556"},
+    {ad:"🎁 Sürpriz", renk:"#d6b370", yazi:"#1a1206"},
+    {ad:"🎁 Sürpriz", renk:"#c8283c"},
+    {ad:"🎁 Sürpriz", renk:"#1d3556"},
+    {ad:"🎁 Sürpriz", renk:"#d6b370", yazi:"#1a1206"},
+    {ad:"🎁 Sürpriz", renk:"#c8283c"},
+    {ad:"🎁 Sürpriz", renk:"#1d3556"},
+    {ad:"🎁 Sürpriz", renk:"#d6b370", yazi:"#1a1206"},
+    {ad:"🎁 Sürpriz", renk:"#c8283c"},
+    {ad:"🎁 Sürpriz", renk:"#1d3556"},
+    {ad:"🎁 Sürpriz", renk:"#d6b370", yazi:"#1a1206"},
+    {ad:"🎁 Sürpriz", renk:"#c8283c"},
+    {ad:"🎁 Sürpriz", renk:"#1d3556"},
+    {ad:"🎁 Sürpriz", renk:"#d6b370", yazi:"#1a1206"}
   ]
 };
 /* ============================================== */
@@ -503,12 +475,7 @@ draw();
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(draw);
 
 var rot=0,busy=false;
-var carkAcilis=new Date('2026-12-31T00:00:00+03:00').getTime();
-function carkKilitKontrol(){var kilitli=Date.now()<carkAcilis;go.disabled=busy||kilitli;go.textContent=kilitli?'31 Aralık’ta açılıyor':'Çarkı çevir'}
 function say(t){msg.textContent=t||''}
-carkKilitKontrol();
-var kilitZamanlayici=setInterval(carkKilitKontrol,500);
-
 function cihazId(){
   var id=null;
   try{id=localStorage.getItem('cark_id')}catch(e){}
@@ -521,11 +488,11 @@ function cihazId(){
   return id;
 }
 function showRes(k){
-  document.getElementById('cwResT').textContent=k.tur==='hediye'?T('Hediye kazandın:')+' '+T(k.metin)+' '+(k.simge||'🎁'):T('Kazandın:')+' '+T(k.ad)+' '+T('indirim');
+  document.getElementById('cwResT').textContent=k.tur==='hediye'?T(k.metin)+' '+T('kazandınız!')+' '+(k.simge||'🎁'):k.ad+' '+T('indirim kazandınız!');
   document.getElementById('cwKod').textContent=k.kod;
   var b=new Date(k.bitis);
-  var koşul='';
-  if(k.min){koşul=' '+k.min+' ₺ '+T('ve üzeri hesapta geçerli.');if(k.max)koşul+=' '+T('İndirim üst sınırı:')+' '+k.max+' ₺.';koşul+=' '+T('Diğer kampanyalarla birleştirilemez.')}
+  var koşul=k.max?' '+T('İndirim üst sınırı:')+' '+k.max+' ₺.':'';
+  koşul+=' '+T('Diğer kampanyalarla birleştirilemez.')+' '+T('Çarkı çevirme şartı: minimum 200 ₺ hesap.');
   document.getElementById('cwResP').textContent=T('Bu kodu kasada göster.')+' '+T('Son kullanma:')+' '+b.toLocaleDateString(window.LANG==='en'?'en-GB':'tr-TR')+'.'+koşul;
   res.classList.add('on');
 }
@@ -537,13 +504,13 @@ function spin(k){
   var done=false;
   function fin(){
     if(done)return;done=true;
-    showRes(k);busy=false;carkKilitKontrol();
+    showRes(k);busy=false;go.disabled=false;
   }
   cv.addEventListener('transitionend',fin,{once:true});
   setTimeout(fin,5600);
 }
 go.onclick=function(){
-  if(busy||Date.now()<carkAcilis){carkKilitKontrol();return;}
+  if(busy)return;
   busy=true;go.disabled=true;res.classList.remove('on');say(T('Çark hazırlanıyor…'));
   fetch('/api/cark',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:cihazId(),ekran:[screen.width,screen.height,window.devicePixelRatio,navigator.language].join('x')})})
   .then(function(r){return r.json().catch(function(){return {}}).then(function(j){return {s:r.status,j:j}})})
@@ -552,11 +519,11 @@ go.onclick=function(){
       try{localStorage.setItem('cark_kupon',JSON.stringify(x.j))}catch(e){}
       say('');spin(x.j);return;
     }
-    busy=false;carkKilitKontrol();
+    busy=false;go.disabled=false;
     if(x.s===409)say(T('Çevirme hakkını kullandın. 3 gün sonra tekrar dene.'));
     else if(x.s===429)say(T('Çok fazla deneme. Biraz sonra tekrar dene.'));
     else say(T('Sistem şu an hazır değil. Kasadan yardım iste.'));
-  }).catch(function(){busy=false;carkKilitKontrol();say(T('Bağlantı hatası. Tekrar dene.'))});
+  }).catch(function(){busy=false;go.disabled=false;say(T('Bağlantı hatası. Tekrar dene.'))});
 };
 try{
   var k=JSON.parse(localStorage.getItem('cark_kupon')||'null');
@@ -564,6 +531,22 @@ try{
 }catch(e){}
 })();
 </script>
+<script>(function(){
+var kutu=document.getElementById('gs'),hedef=Date.parse('2027-01-01T00:00:00+03:00'),z;
+function iki(n){return (n<10?'0':'')+n}
+function tik(){
+  var f=hedef-Date.now();
+  if(f<=0){clearInterval(z);
+    if(f<-7*864e5){kutu.remove();return}
+    var h=document.createElement('h2');h.textContent=window.t('Mutlu Yıllar!');kutu.innerHTML='';kutu.appendChild(h);return}
+  var s=Math.floor(f/1000);
+  document.getElementById('gsG').textContent=Math.floor(s/86400);
+  document.getElementById('gsS').textContent=iki(Math.floor(s/3600)%24);
+  document.getElementById('gsD').textContent=iki(Math.floor(s/60)%60);
+  document.getElementById('gsN').textContent=iki(s%60);
+}
+z=setInterval(tik,1000);tik();
+})();</script>
 <!-- KAR YAĞIŞI -->
 <canvas id="snow" aria-hidden="true"></canvas>
 <script>(function(){var c=document.getElementById('snow');if(!c||matchMedia('(prefers-reduced-motion:reduce)').matches)return;var x=c.getContext('2d'),F=[],W,H;
